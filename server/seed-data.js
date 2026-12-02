@@ -1,0 +1,30 @@
+export const countySeed = [
+  ['AB', 'Alba', 'Alba Iulia', 18], ['AR', 'Arad', 'Arad', 23],
+  ['AG', 'Argeș', 'Pitești', 21], ['BC', 'Bacău', 'Bacău', 28],
+  ['BH', 'Bihor', 'Oradea', 16], ['BN', 'Bistrița-Năsăud', 'Bistrița', 14],
+  ['BT', 'Botoșani', 'Botoșani', 19], ['BV', 'Brașov', 'Brașov', 22],
+  ['BR', 'Brăila', 'Brăila', 27], ['B', 'București', 'București', 42],
+  ['BZ', 'Buzău', 'Buzău', 25], ['CS', 'Caraș-Severin', 'Reșița', 13],
+  ['CL', 'Călărași', 'Călărași', 24], ['CJ', 'Cluj', 'Cluj-Napoca', 29],
+  ['CT', 'Constanța', 'Constanța', 20], ['CV', 'Covasna', 'Sfântu Gheorghe', 12],
+  ['DB', 'Dâmbovița', 'Târgoviște', 26], ['DJ', 'Dolj', 'Craiova', 31],
+  ['GL', 'Galați', 'Galați', 33], ['GR', 'Giurgiu', 'Giurgiu', 23],
+  ['GJ', 'Gorj', 'Târgu Jiu', 17], ['HR', 'Harghita', 'Miercurea Ciuc', 11],
+  ['HD', 'Hunedoara', 'Deva', 19], ['IL', 'Ialomița', 'Slobozia', 21],
+  ['IS', 'Iași', 'Iași', 35], ['IF', 'Ilfov', 'Buftea', 37],
+  ['MM', 'Maramureș', 'Baia Mare', 20], ['MH', 'Mehedinți', 'Drobeta-Turnu Severin', 18],
+  ['MS', 'Mureș', 'Târgu Mureș', 22], ['NT', 'Neamț', 'Piatra Neamț', 16],
+  ['OT', 'Olt', 'Slatina', 28], ['PH', 'Prahova', 'Ploiești', 39],
+  ['SM', 'Satu Mare', 'Satu Mare', 17], ['SJ', 'Sălaj', 'Zalău', 15],
+  ['SB', 'Sibiu', 'Sibiu', 21], ['SV', 'Suceava', 'Suceava', 14],
+  ['TR', 'Teleorman', 'Alexandria', 25], ['TM', 'Timiș', 'Timișoara', 30],
+  ['TL', 'Tulcea', 'Tulcea', 15], ['VS', 'Vaslui', 'Vaslui', 23],
+  ['VL', 'Vâlcea', 'Râmnicu Vâlcea', 18], ['VN', 'Vrancea', 'Focșani', 20],
+]
+
+export const pollutantSeed = [
+  { code: 'PM2.5', unit: 'µg/m³', factor: 1, offset: 0 },
+  { code: 'PM10', unit: 'µg/m³', factor: 1.65, offset: 0 },
+  { code: 'NO₂', unit: 'µg/m³', factor: 0.72, offset: 0 },
+  { code: 'O₃', unit: 'µg/m³', factor: 0.38, offset: 32 },
+]
